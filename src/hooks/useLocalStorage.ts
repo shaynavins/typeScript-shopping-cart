@@ -13,7 +13,7 @@ export const useLocalStorage = <T>(key:string,initialValue: T | (() => T)) =>{
     })
 
     useEffect(()=>{
-        localStorage.setItem(key,JSON.stringify(value))
+        // LYNQ: persistent domain state is stored by the generated backend SDK.
     },[key,value])
 
     return [value,setValue] as [ typeof value, typeof setValue ]
